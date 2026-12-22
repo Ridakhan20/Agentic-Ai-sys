@@ -1,0 +1,14 @@
+# Local development / Windows dependencies.
+# Use this for running and testing on your own machine (SQLite + built-in
+# server). It omits uvloop (no Windows wheel) and the PostgreSQL driver, which
+# are only needed on the Linux production server — those are in requirements.txt.
+#
+#   py -m pip install -r requirements-local.txt
+fastapi
+uvicorn
+SQLAlchemy>=2
+pydantic
+python-dotenv
+httpx
+tzdata
+pytest

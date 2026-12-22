@@ -1,0 +1,23 @@
+# Secrets — never commit real credentials
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Databases / local data
+*.db
+*.sqlite3
+
+# Logs & backups
+*.log
+backups/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

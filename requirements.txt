@@ -1,0 +1,17 @@
+# Web framework + ASGI server
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+gunicorn==23.0.0
+
+# Data / ORM
+SQLAlchemy==2.0.36
+psycopg2-binary==2.9.10        # PostgreSQL driver (production server)
+
+# Validation / config / HTTP client
+pydantic==2.10.3
+python-dotenv==1.0.1
+httpx==0.28.1                  # used to call the LLM API (Anthropic / OpenAI)
+tzdata==2024.2                 # IANA timezone database (for the clock tool)
+
+# Testing
+pytest==8.3.4
